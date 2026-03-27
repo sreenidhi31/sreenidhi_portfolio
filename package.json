@@ -1,0 +1,22 @@
+{
+  "name": "sreenidhi-portfolio",
+  "version": "1.0.0",
+  "description": "Sreenidhi AT - BCA Portfolio",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "init-db": "node initDB.js"
+  },
+  "keywords": [],
+  "author": "Sreenidhi AT",
+  "license": "ISC",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "body-parser": "^2.2.2",
+    "express": "^5.2.1",
+    "mysql2": "^3.20.0"
+  }
+}
